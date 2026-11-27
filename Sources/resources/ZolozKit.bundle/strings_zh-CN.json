@@ -11,6 +11,7 @@
   "zdoc_submit": "确认清晰",
   "zdoc_retry": "重新拍摄",
   "zdoc_processing": "正在处理...",
+  "zdoc_portrait_capture_hint": "请使用竖屏完成操作",
   "zdoc_success": "正在处理...",
   "zdoc_timeout_title": "操作超时",
   "zdoc_timeout_msg": "请保证证件类型符合要求，证件清晰无反光",

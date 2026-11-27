@@ -11,6 +11,7 @@
   "zdoc_submit": "Submit",
   "zdoc_retry": "Retry",
   "zdoc_processing": "Processing...",
+  "zdoc_portrait_capture_hint": "Please use portrait orientation to complete the operation",
   "zdoc_success": "Processing...",
   "zdoc_timeout_title": "Operation timeout",
   "zdoc_timeout_msg": "Please make sure your ID is clear and non-reflective",
