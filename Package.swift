@@ -101,7 +101,7 @@ let package = Package(
         .binaryTarget(
             name: "APPSecuritySDK_ekyc",
             url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/APPSecuritySDK_ekyc.xcframework.zip",
-            checksum: "daac46410a528a6732b4e1b658d15a8cdce5c0403530ce718bc7e02740d2a40e"
+            checksum: "ffc303ba2079831fcf3005bc5d7baaf3022cc5f60fb9f37e8b74ecb219c2262d"
         ),
         .binaryTarget(
             name: "faceguard",
