@@ -1,0 +1,14 @@
+Specs/zolozkit/2.3.2.261228175307/zolozkit.podspec
+  h_3a3b279e78a84f 1-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fd6fa9054f0a51fed4677511cae5dfa4bba1d0d1",
+  "prompts": {},
+  "humans": {
+    "h_3a3b279e78a84f": {
+      "author": "yanzhihao <yancheng.yzh@digital-engine.com>"
+    }
+  }
+}
