@@ -50,143 +50,143 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "zolozkit",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/zolozkit.xcframework.zip",
-            checksum: "af40c1e3a845b3e574beaaefe2b406d43e17617f9068b1aa38846b96f43de298"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/zolozkit.xcframework.zip",
+            checksum: "5b9eec3bb08fa332684f1f2a6c84e201a66c580d353c536c4afc2112dd8d955c"
         ),
         .binaryTarget(
             name: "hummer",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/hummer.xcframework.zip",
-            checksum: "5c446a329ad3cff9836fb30450874534b6a5fa9184f083aa9f207461dfd00c10"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/hummer.xcframework.zip",
+            checksum: "2f6d868279901d5f00d8ca8c1aad87a7ad931909ee03130c5bd35cd830911abf"
         ),
         .binaryTarget(
             name: "ZolozIdentityManager",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZolozIdentityManager.xcframework.zip",
-            checksum: "5b013bea207c3ed7a463b22ad29d3f98720d7a9273417245ce07528f4c209708"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZolozIdentityManager.xcframework.zip",
+            checksum: "dc0d6dbc8743b148e57441259de73c5ddf839a29397d0b05907c700e68e7cb5b"
         ),
         .binaryTarget(
             name: "BioAuthEngine",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/BioAuthEngine.xcframework.zip",
-            checksum: "db92cb13a3a9e26b446c1339656364c7e7c0f36f8401ff7d80e9d02cd3bbd083"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/BioAuthEngine.xcframework.zip",
+            checksum: "ce052ceaa1cecb6729b3a22ae615cffae9eb0f280698b5216d476a83944b9855"
         ),
         .binaryTarget(
             name: "BioAuthAPI",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/BioAuthAPI.xcframework.zip",
-            checksum: "54f01abfffe256189453f6a9c767279a905cf2523a8f185e28a756dd2a82b496"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/BioAuthAPI.xcframework.zip",
+            checksum: "aeb5948314c35c236b1b23d61e842d16e0dd1f8bd07de03a90ea642ff69554c5"
         ),
         .binaryTarget(
             name: "ZLZProtoBufferLite",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZLZProtoBufferLite.xcframework.zip",
-            checksum: "01032520117f316b9bbff40120c165d0728b2d8680cfe96aae61071d177b4205"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZLZProtoBufferLite.xcframework.zip",
+            checksum: "3b05b53aace7bd8449c8e6d3cf289172b6c877d29e0215b9c2e01b89a9be201f"
         ),
         .binaryTarget(
             name: "ToygerService",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ToygerService.xcframework.zip",
-            checksum: "c327cd97eb9b35427997dfc69a8c9290d8bf98cf14eacee63ee4d8ea6abf133e"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ToygerService.xcframework.zip",
+            checksum: "c47607586468e1549c57c85f5f0ca3921160131cb0812841636defc79d73fda1"
         ),
         .binaryTarget(
             name: "ToygerServiceAlgo",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ToygerServiceAlgo.xcframework.zip",
-            checksum: "913ad14fe874e5fcfc6fa4fcd826eeefacdc7bce43ee82e13be163ee79a793d9"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ToygerServiceAlgo.xcframework.zip",
+            checksum: "6bba275ea8579e9183933d8d3245e6f570bd8985783c5ada72b55f20d3fbf6f9"
         ),
         .binaryTarget(
             name: "xNN",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/xNN.xcframework.zip",
-            checksum: "9b99312bbc26116e1c82a9a60b4cd13307e5528984474392ad249720b82c4462"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/xNN.xcframework.zip",
+            checksum: "11917c88bd72392f4083607a6f57e216eb1b27f61be2e79a868dd5d60cb4e4d3"
         ),
         .binaryTarget(
             name: "APBToygerGarfield",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/APBToygerGarfield.xcframework.zip",
-            checksum: "6531a265757389be09dc0cdae3365774179cb2b05ef8e570f37d3581bdf57640"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/APBToygerGarfield.xcframework.zip",
+            checksum: "041ded03a4be5daf00f5f86530ed5f531f475bf4b5bbd742a9e8a95c5433c0c6"
         ),
         .binaryTarget(
             name: "APPSecuritySDK_ekyc",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/APPSecuritySDK_ekyc.xcframework.zip",
-            checksum: "ffc303ba2079831fcf3005bc5d7baaf3022cc5f60fb9f37e8b74ecb219c2262d"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/APPSecuritySDK_ekyc.xcframework.zip",
+            checksum: "bb43fd1337f93987c9a7324ad3829d02a0cb6a702482f1e704d948eae5992834"
         ),
         .binaryTarget(
             name: "faceguard",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/faceguard.xcframework.zip",
-            checksum: "fe8674c3edd17852b5b1d303719683201ec080096755a9e9e7618644479c9342"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/faceguard.xcframework.zip",
+            checksum: "e0a70ce7c572d650cb1b5a33375ba4d9e63b272aee17761384cc39cd68eb3fe8"
         ),
         .binaryTarget(
             name: "APBToygerFacade",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/APBToygerFacade.xcframework.zip",
-            checksum: "f6a4c1701ca178ff12a6d4f3ccf38e86b2a7679c9c931d7c921af2a3b09a92b5"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/APBToygerFacade.xcframework.zip",
+            checksum: "351e346579480df762656676d973bbbda8af80dfa0a9b1689224532ef5833b09"
         ),
         .binaryTarget(
             name: "ZolozDocScan",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZolozDocScan.xcframework.zip",
-            checksum: "2601dc700e75e0d634ad61d0aeb797154e76c0b728582dac57e0b3c6309f57b8"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZolozDocScan.xcframework.zip",
+            checksum: "876e99461be5c4dc5fd977adac1dbb00c49b191535524629d13174f4f6d923dd"
         ),
         .binaryTarget(
             name: "ZolozDoc",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZolozDoc.xcframework.zip",
-            checksum: "ff4589c369ebfc5f91b32ca3eaac80546c177dc92636501e796745a38fe2e721"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZolozDoc.xcframework.zip",
+            checksum: "329eea7da37fbdf42640dbb6f4dfda3f4c325a5b856f35a612e32ce456f0fde7"
         ),
         .binaryTarget(
             name: "ZolozNfcReader",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZolozNfcReader.xcframework.zip",
-            checksum: "6d969cc27e7c9ea24dd26cae738eb34d2e1cadf68e432d3ab1ea4746726e77d2"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZolozNfcReader.xcframework.zip",
+            checksum: "e10157cad16d4e6808f54ebfcbec86c21a6652cf8a2d0b84333d5194a60f6fc0"
         ),
         .binaryTarget(
             name: "ZolozSensorServices",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZolozSensorServices.xcframework.zip",
-            checksum: "aa1bd6ec0ac4ede9125f30c2361344bb8990eb432c47768d1d0a11788252fd74"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZolozSensorServices.xcframework.zip",
+            checksum: "ffa5d94eeac8f801dc86e19902a9263da0a07e4d56c063b5187023ef2f198221"
         ),
         .binaryTarget(
             name: "zrpc",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/zrpc.xcframework.zip",
-            checksum: "c06d19f804b3aee35e5d7fe34f65580426f08f1705c10dabc7c509ebe0abea52"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/zrpc.xcframework.zip",
+            checksum: "29d0fdc2244e0a1a28a71f1d7649e3616954df5e262ac27c2c7f51e0a4915fb5"
         ),
         .binaryTarget(
             name: "dfplite",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/dfplite.xcframework.zip",
-            checksum: "86b4a6871831189cce2dfac6839a2104baf378e1b2f2b6bd031146e7fc370d97"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/dfplite.xcframework.zip",
+            checksum: "2566257df37fea5fb47fa5490e3239237d7759f89b021b7e26caefc1c9696bf9"
         ),
         .binaryTarget(
             name: "APLogLite",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/APLogLite.xcframework.zip",
-            checksum: "22e259fd590b925716eb4060f01b7c3c9cf2b73aa30a53e3a4b18bf8be9bf362"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/APLogLite.xcframework.zip",
+            checksum: "94e5d8eec7029a0c834d249bdd9fc7d25169cf5372ae83df78b0904b86fd218c"
         ),
         .binaryTarget(
             name: "ZLZWebContainerAdapter",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZLZWebContainerAdapter.xcframework.zip",
-            checksum: "8abd31d769d5959babda54c21d4fb7b0bbcb5c469f10d5b7f27703ab6cb53286"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZLZWebContainerAdapter.xcframework.zip",
+            checksum: "8bbccf01375178b65d8176df993d77c2c81f79f6c29d309b22d9c1d5fd9d7bdc"
         ),
         .binaryTarget(
             name: "WebContainerLite",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/WebContainerLite.xcframework.zip",
-            checksum: "d1ce1bc8cc7960e3291d551693b987ddbd81b9c523462396f1d753e0e6628266"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/WebContainerLite.xcframework.zip",
+            checksum: "03a47f02066ffc65d190afc2f583a1535eeaf8046ac229b77630db841321feed"
         ),
         // New in 2.2.1
         .binaryTarget(
             name: "ZLocationCheck",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZLocationCheck.xcframework.zip",
-            checksum: "8116c7db21ae59d84c126faeebaffabe1ad03ed460aae918eefb5c999e314b56"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZLocationCheck.xcframework.zip",
+            checksum: "bb5b3f4452996ca74fd33665e57c66d4c183618b3e17cfc9d7493779740127a9"
         ),
         .binaryTarget(
             name: "ZVideoVerify",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZVideoVerify.xcframework.zip",
-            checksum: "4a553e849fd81cb7f3912f72cca7983688dd1e3092119b8bb2f923e62c51a94f"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZVideoVerify.xcframework.zip",
+            checksum: "24d568bcfd727744694396425f427005e6206302e636c45875c5a0971c95b7ce"
         ),
 
         // nuisdk (new in 2.2.8)
         .binaryTarget(
             name: "nuisdk",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/nuisdk.xcframework.zip",
-            checksum: "644f8e031c0d057211e0c13af11fc2ade7cccb5a4633a7bae3544a742ef2acca"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/nuisdk.xcframework.zip",
+            checksum: "751fcbfc46041a4e80a05da1a5fc939486b96ba30ef40569c2ef7dd768c3e51a"
         ),
         .binaryTarget(
             name: "ZolozNfcIDReader",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/ZolozNfcIDReader.xcframework.zip",
-            checksum: "4c5096274ce327dc866b61cf7fff5acd1873dcd3df0160b3b8b976a5ca5df2f4"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/ZolozNfcIDReader.xcframework.zip",
+            checksum: "b3b5dfc9da7cfb783500ecf0c950ea9c076a16adbb0fa536ab5edf044412ac83"
         ),
 
         // vangoghSecurity (new in 2.2.9)
         .binaryTarget(
             name: "vangoghSecurity",
-            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.0/vangoghSecurity.xcframework.zip",
-            checksum: "8fe0e916de9c49f4b7a53ed39f33d32543b8fdc02934dfcfeeb22056742550d8"
+            url: "https://hk-production-cdn.zoloz.net/ios/SPM/2.3.2/vangoghSecurity.xcframework.zip",
+            checksum: "a6568d5dc5f0fe9ca2868deff4b2a645c180a0a06d1c6a384e269b96083a7608"
         ),
 
         //MARK: - subTargets
@@ -199,7 +199,9 @@ let package = Package(
                 .copy("ZolozKit.bundle"),
                 .copy("ZolozNfcReader.bundle"),
                 .copy("WebContainerLite.bundle"),
-                .copy("vangoghSecurityResources.bundle")
+                .copy("vangoghSecurityResources.bundle"),
+                // podspec dtsecurity.resources 包含该 plist（vangoghSecurity 运行时会读取其 CFBundleVersion）
+                .copy("vangoghSecurity-Info.plist")
             ]
         ),
 
@@ -283,14 +285,32 @@ let package = Package(
                 .target(name: "vangoghSecurity")
             ],
             linkerSettings: [
-                // vangoghSecurity 系统框架依赖，对齐 podspec dtsecurity subspec
+                // vangoghSecurity 系统框架依赖，对齐 podspec dtsecurity.frameworks
+                .linkedFramework("UIKit"),
+                .linkedFramework("Foundation"),
+                .linkedFramework("CoreTelephony"),
+                .linkedFramework("AVFoundation"),
+                .linkedFramework("AVKit"),
+                .linkedFramework("SystemConfiguration"),
+                .linkedFramework("CFNetwork"),
                 .linkedFramework("Network"),
+                .linkedFramework("Security"),
                 // podspec 中为 weak_frameworks；SPM 无法声明 weak 链接，以下框架 iOS 11+ 均存在，按强链接处理
-                .linkedFramework("Contacts"),
-                .linkedFramework("CallKit"),
+                .linkedFramework("AdSupport"),
+                .linkedFramework("AppTrackingTransparency"),
                 .linkedFramework("DeviceCheck"),
+                .linkedFramework("Contacts"),
+                .linkedFramework("Photos"),
+                .linkedFramework("CallKit"),
                 .linkedFramework("MessageUI"),
-                .linkedFramework("Photos")
+                .linkedFramework("CoreLocation"),
+                .linkedFramework("CryptoKit"),
+                .linkedFramework("ARKit"),
+                .linkedFramework("CoreMotion"),
+                // 对齐 podspec dtsecurity.libraries（ZolozKitCore 中已声明同名库，此处保持一致）
+                .linkedLibrary("c++"),
+                .linkedLibrary("z"),
+                .linkedLibrary("resolv")
             ]
         ),
 

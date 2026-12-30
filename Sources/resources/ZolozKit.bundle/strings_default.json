@@ -453,6 +453,8 @@
   "zface_willing_reminder": "Please state clearly: 'Agree.'",
   "zface_willing_tip_message": "Please listen and confirm the following sentence",
   "zface_willing_confirm_txt": "Agree",
+  "zface_willing_button_txt": "Agree",
+  "zface_willing_button_wait_tip": "Please wait until the statement ends and then say 'Agree' or click the button.",
   "zdoc_age_not_allowed_title": "Age Verification Required",
   "zdoc_age_not_allowed_msg": "Your age does not meet the requirements. Please use valid document for verification.",
   "zdoc_field_not_allowed_title": "Information Recognition Prompt",

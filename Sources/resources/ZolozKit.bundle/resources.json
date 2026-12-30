@@ -47,12 +47,15 @@
     "zface_willing_prompt_done_color": "#FF1677FF",
     "zface_willing_confirm_txt_init_color": "#4500041A",
     "zface_willing_confirm_txt_done_color": "#FF1677FF",
+    "zface_confirm_btn_bg_color": "#FF1677FF",
+    "zface_confirm_btn_text_color": "#FFFFFFFF",
+    "zface_willing_button_wait_tip_color": "#9D00040C",
     "upload_image_icon_bgc": "#06000055"
   },
   "image": {
     "title_bar_back": "img/img-back-black.png",
     "doc_capture_button": "img/doc_capture_button.png",
-    "doc_album_button": "img/doc_album_button.png",
+    "doc_album_button": "img/doc_album_button.png"
   },
   "bool": {
     "title_bar_with_line": true,

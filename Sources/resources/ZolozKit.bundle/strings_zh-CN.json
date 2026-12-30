@@ -441,6 +441,8 @@
   "zface_willing_reminder": "请清晰地说出：“同意”",
   "zface_willing_tip_message": "请倾听并确认下方的提示",
   "zface_willing_confirm_txt": "同意",
+  "zface_willing_button_txt": "同意",
+  "zface_willing_button_wait_tip": "请等待声明播报结束，然后说出“同意”或点击按钮。",
   "zdoc_age_not_allowed_title": "年龄检测提示",
   "zdoc_age_not_allowed_msg": "您的年龄不符合要求，请使用符合要求的证件进行验证",
   "zdoc_field_not_allowed_title": "信息识别提示",
